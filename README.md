@@ -3,9 +3,9 @@
 A console-based, menu-driven Java application that calculates BMI and recommends a diet plan.
 
 **Course:** Object Oriented Programming with Java (1BCS302)
-
+ 
 ## Features
-- Add user profiles
+- Add user profiles 
 - Calculate BMI and health category
 - Recommend daily calories and a meal plan
 - Individual report and summary of all users
