@@ -19,7 +19,7 @@ A console-based, menu-driven Java application that calculates BMI and recommends
 | 3 | Inheritance, interface, polymorphism |
 | 4 | Custom exception, try-catch-finally |
 | 5 | Threads, enum, wrapper classes |
-
+ 
 ## How to Run
 ```bash
 javac program.java
