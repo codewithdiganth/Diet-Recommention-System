@@ -14,7 +14,7 @@ A console-based, menu-driven Java application that calculates BMI and recommends
 ## Java Concepts Used
 | Module | Concepts |
 |---|---|
-| 1 | Loop, switch, menu-driven control flow | 
+| 1 | Loop, switch, menu-driven control flow |  
 | 2 | Classes, objects, constructors |
 | 3 | Inheritance, interface, polymorphism |
 | 4 | Custom exception, try-catch-finally |
